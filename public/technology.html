@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Technology - NewsHub Pro</title>
+    <link rel="stylesheet" href="css/technology.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div>
+            <div class="logo">NewsHub Pro</div>
+            <div class="tagline">Professional News & Analysis</div>
+          </div>
+          <nav>
+            <ul>
+              <li><a href="index.html" class="nav-link">Home</a></li>
+              <li><a href="world.html" class="nav-link">World</a></li>
+              <li>
+                <a href="technology.html" class="nav-link active">Technology</a>
+              </li>
+              <li><a href="business.html" class="nav-link">Business</a></li>
+              <li><a href="sports.html" class="nav-link">Sports</a></li>
+              <li><a href="politics.html" class="nav-link">Politics</a></li>
+              <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Tech Hero Section -->
+      <div class="tech-hero">
+        <div class="tech-hero-content">
+          <h1>Technology & Innovation</h1>
+          <p>
+            Discover the latest breakthroughs, emerging trends, and cutting-edge
+            innovations shaping our digital future. From AI and quantum
+            computing to sustainable tech solutions.
+          </p>
+
+          <div class="tech-categories">
+            <div class="tech-category-badge" onclick="filterByCategory('AI')">
+              Artificial Intelligence
+            </div>
+            <div
+              class="tech-category-badge"
+              onclick="filterByCategory('Quantum')"
+            >
+              Quantum Computing
+            </div>
+            <div
+              class="tech-category-badge"
+              onclick="filterByCategory('Blockchain')"
+            >
+              Blockchain
+            </div>
+            <div class="tech-category-badge" onclick="filterByCategory('IoT')">
+              Internet of Things
+            </div>
+            <div
+              class="tech-category-badge"
+              onclick="filterByCategory('Biotech')"
+            >
+              Biotechnology
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Tech Story -->
+      <div class="featured-tech">
+        <div class="featured-tech-header">
+          <h2 class="featured-tech-title">Featured Technology Story</h2>
+        </div>
+
+        <div class="featured-story" id="featuredTech">
+          <div class="featured-story-content">
+            <div class="featured-text">
+              <span class="featured-category">Loading...</span>
+              <h3 class="featured-headline">
+                Loading Featured Technology Story...
+              </h3>
+              <p class="featured-description">
+                Please wait while we fetch the latest tech news...
+              </p>
+              <div class="featured-meta">
+                <span>NewsHub Pro</span>
+                <span>Just now</span>
+              </div>
+            </div>
+            <div class="featured-visual">⚛️</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Latest Tech News -->
+      <div class="tech-news-section">
+        <div class="section-header">
+          <h2 class="section-title">Latest Tech News</h2>
+          <a href="#" class="view-all">View All Tech News</a>
+        </div>
+
+        <div class="tech-grid" id="techGrid">
+          <div class="loading">
+            <div class="spinner"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Innovation Spotlight -->
+      <div class="innovation-section">
+        <div class="section-header">
+          <h2 class="section-title">Innovation Spotlight</h2>
+          <a href="#" class="view-all">Explore Innovations</a>
+        </div>
+
+        <div class="innovation-grid" id="innovationGrid">
+          <div class="innovation-card">
+            <span class="innovation-icon">🧠</span>
+            <h4 class="innovation-title">Loading innovations...</h4>
+            <p class="innovation-description">
+              Please wait while we fetch the latest technology innovations.
+            </p>
+            <div class="innovation-meta">NewsHub Pro</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Trends -->
+      <div class="trends-section">
+        <div class="section-header">
+          <h2 class="section-title">Trending in Technology</h2>
+          <a href="#" class="view-all">View All Trends</a>
+        </div>
+
+        <div class="trends-grid" id="trendsGrid">
+          <div class="trend-item">
+            <div class="trend-number">1</div>
+            <div class="trend-content">
+              <h4 class="tech-card-title">Loading trending topics...</h4>
+              <div class="innovation-meta">Please wait</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>NewsHub Pro Tech</h3>
+            <p style="color: #cbd5e1; margin-bottom: 1.5rem; line-height: 1.6">
+              Stay ahead of the curve with comprehensive technology coverage,
+              expert analysis, and breaking news from the world of innovation.
+            </p>
+            <div style="display: flex; gap: 1rem">
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >📧</a
+              >
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >🐦</a
+              >
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >📘</a
+              >
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >📱</a
+              >
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h3>Technology Categories</h3>
+            <a href="#">Artificial Intelligence</a>
+            <a href="#">Quantum Computing</a>
+            <a href="#">Blockchain & Crypto</a>
+            <a href="#">Internet of Things</a>
+            <a href="#">Cybersecurity</a>
+            <a href="#">Space Technology</a>
+          </div>
+
+          <div class="footer-section">
+            <h3>Tech Resources</h3>
+            <a href="#">Product Reviews</a>
+            <a href="#">Tech Tutorials</a>
+            <a href="#">Industry Reports</a>
+            <a href="#">Startup Coverage</a>
+            <a href="#">Tech Events</a>
+            <a href="#">Innovation Hub</a>
+          </div>
+
+          <div class="footer-section">
+            <h3>Connect</h3>
+            <a href="#">Tech Newsletter</a>
+            <a href="#">Developer Community</a>
+            <a href="#">Tech Podcast</a>
+            <a href="#">Expert Interviews</a>
+            <a href="#">Submit Tech News</a>
+            <a href="#">Advertise With Us</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 NewsHub Pro Technology. All rights reserved. | Leading
+            technology journalism since 2020
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- API Integration -->
+    <script src="js/api.js"></script>
+    <script>
+      // Category filtering functionality
+      function filterByCategory(category) {
+        console.log(`Filtering articles by category: ${category}`);
+        alert(
+          `🔍 Filtering Technology News by: ${category}\n\nShowing all articles related to ${category} technology. In a production environment, this would dynamically filter and display relevant articles.`
+        );
+      }
+    </script>
+  </body>
+</html>

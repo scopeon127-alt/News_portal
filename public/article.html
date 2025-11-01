@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Article - NewsHub Pro</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+        line-height: 1.6;
+        color: #1a202c;
+        background: linear-gradient(
+          135deg,
+          #0f172a 0%,
+          #1e293b 25%,
+          #0f766e 100%
+        );
+        min-height: 100vh;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      header {
+        background: rgba(15, 23, 42, 0.95);
+        backdrop-filter: blur(20px);
+        border-bottom: 2px solid #0d9488;
+        box-shadow: 0 4px 25px rgba(13, 148, 136, 0.15);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+
+      .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.25rem 0;
+      }
+
+      .logo {
+        font-size: 2.5rem;
+        font-weight: 800;
+        background: linear-gradient(
+          135deg,
+          #0d9488 0%,
+          #14b8a6 50%,
+          #5eead4 100%
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        cursor: pointer;
+      }
+
+      .back-button {
+        background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+        color: white;
+        padding: 0.75rem 1.5rem;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: 600;
+        transition: all 0.3s ease;
+      }
+
+      .back-button:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(13, 148, 136, 0.4);
+      }
+
+      main {
+        background: white;
+        margin: 2rem auto;
+        border-radius: 24px;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+        overflow: hidden;
+        min-height: 85vh;
+      }
+
+      .article-container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 4rem 3rem;
+      }
+
+      .article-header {
+        margin-bottom: 3rem;
+        padding-bottom: 2rem;
+        border-bottom: 2px solid #e2e8f0;
+      }
+
+      .article-category {
+        background: linear-gradient(135deg, #0d9488 0%, #14b8a6 100%);
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 20px;
+        font-size: 0.875rem;
+        font-weight: 700;
+        display: inline-block;
+        margin-bottom: 1.5rem;
+        text-transform: uppercase;
+      }
+
+      .article-title {
+        font-size: 2.5rem;
+        font-weight: 900;
+        color: #1e293b;
+        line-height: 1.2;
+        margin-bottom: 1.5rem;
+      }
+
+      .article-meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+        color: #64748b;
+        font-size: 0.95rem;
+      }
+
+      .article-author {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        font-weight: 600;
+      }
+
+      .article-image {
+        width: 100%;
+        height: 400px;
+        object-fit: cover;
+        border-radius: 16px;
+        margin-bottom: 2rem;
+      }
+
+      .article-content {
+        font-size: 1.125rem;
+        line-height: 1.8;
+        color: #475569;
+      }
+
+      .article-content p {
+        margin-bottom: 1.5rem;
+      }
+
+      .article-source {
+        margin-top: 3rem;
+        padding: 2rem;
+        background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+        border-radius: 16px;
+        border-left: 4px solid #0d9488;
+      }
+
+      .article-source h3 {
+        color: #1e293b;
+        margin-bottom: 1rem;
+      }
+
+      .article-link {
+        color: #0d9488;
+        font-weight: 600;
+        text-decoration: none;
+        word-break: break-all;
+      }
+
+      .article-link:hover {
+        text-decoration: underline;
+      }
+
+      .loading {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 400px;
+      }
+
+      .spinner {
+        width: 50px;
+        height: 50px;
+        border: 4px solid #e2e8f0;
+        border-top: 4px solid #14b8a6;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+
+      @keyframes spin {
+        0% {
+          transform: rotate(0deg);
+        }
+        100% {
+          transform: rotate(360deg);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .article-container {
+          padding: 2rem 1.5rem;
+        }
+
+        .article-title {
+          font-size: 2rem;
+        }
+
+        .article-image {
+          height: 300px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo" onclick="window.location.href='index.html'">
+            NewsHub Pro
+          </div>
+          <a href="javascript:history.back()" class="back-button">← Back</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="article-container" id="articleContent">
+        <div class="loading">
+          <div class="spinner"></div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      const API_BASE_URL = "http://localhost:3000/api";
+
+      function formatDate(dateString) {
+        const date = new Date(dateString);
+        return date.toLocaleDateString("en-US", {
+          month: "long",
+          day: "numeric",
+          year: "numeric",
+          hour: "2-digit",
+          minute: "2-digit",
+        });
+      }
+
+      async function loadArticle() {
+        // Get article ID from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const articleId = urlParams.get("id");
+
+        if (!articleId) {
+          document.getElementById("articleContent").innerHTML = `
+                    <div style="text-align: center; padding: 4rem;">
+                        <h2>Article not found</h2>
+                        <p>Please go back and select an article.</p>
+                        <a href="index.html" class="back-button" style="display: inline-block; margin-top: 1rem;">Go to Homepage</a>
+                    </div>
+                `;
+          return;
+        }
+
+        try {
+          // Fetch all articles and find the one with matching ID
+          const response = await fetch(`${API_BASE_URL}/news?limit=100`);
+          const data = await response.json();
+
+          if (data.success && data.data.length > 0) {
+            const article = data.data.find((a) => a._id === articleId);
+
+            if (article) {
+              const categoryEmojis = {
+                world: "🌍",
+                technology: "💻",
+                business: "💼",
+                sports: "⚽",
+                politics: "🏛️",
+                general: "📰",
+              };
+
+              const imageUrl =
+                article.imageUrl ||
+                "https://via.placeholder.com/900x500?text=No+Image";
+
+              document.getElementById("articleContent").innerHTML = `
+                            <div class="article-header">
+                                <div class="article-category">
+                                    ${
+                                      categoryEmojis[article.category] || "📰"
+                                    } ${article.category}
+                                </div>
+                                <h1 class="article-title">${article.title}</h1>
+                                <div class="article-meta">
+                                    <div class="article-author">
+                                        <span>✍️</span>
+                                        <span>${
+                                          article.author || article.source
+                                        }</span>
+                                    </div>
+                                    <span>${formatDate(
+                                      article.publishedAt
+                                    )}</span>
+                                </div>
+                            </div>
+
+                            <img src="${imageUrl}" alt="${
+                article.title
+              }" class="article-image" onerror="this.src='https://via.placeholder.com/900x500?text=Image+Not+Available'">
+
+                            <div class="article-content">
+                                ${
+                                  article.content
+                                    ? `<p>${article.content}</p>`
+                                    : ""
+                                }
+                                ${
+                                  article.summary && !article.content
+                                    ? `<p>${article.summary}</p>`
+                                    : ""
+                                }
+                            </div>
+
+                            <div class="article-source">
+                                <h3>Read Full Article at Source:</h3>
+                                <a href="${
+                                  article.url
+                                }" target="_blank" class="article-link">${
+                article.url
+              }</a>
+                            </div>
+                        `;
+
+              // Update page title
+              document.title = `${article.title} - NewsHub Pro`;
+            } else {
+              throw new Error("Article not found");
+            }
+          } else {
+            throw new Error("No articles available");
+          }
+        } catch (error) {
+          console.error("Error loading article:", error);
+          document.getElementById("articleContent").innerHTML = `
+                    <div style="text-align: center; padding: 4rem; color: #dc2626;">
+                        <h2>Error loading article</h2>
+                        <p>${error.message}</p>
+                        <a href="javascript:history.back()" class="back-button" style="display: inline-block; margin-top: 1rem;">Go Back</a>
+                    </div>
+                `;
+        }
+      }
+
+      // Load article when page loads
+      document.addEventListener("DOMContentLoaded", loadArticle);
+    </script>
+  </body>
+</html>

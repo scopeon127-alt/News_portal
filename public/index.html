@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="stylesheet" href="css/index.css" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NewsHub Pro - Breaking News & Global Updates</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div>
+            <div class="logo">NewsHub Pro</div>
+            <div class="tagline">Professional News & Analysis</div>
+          </div>
+          <nav>
+            <ul>
+              <li><a href="index.html" class="nav-link active">Home</a></li>
+              <li><a href="world.html" class="nav-link">World</a></li>
+              <li><a href="technology.html" class="nav-link">Technology</a></li>
+              <li><a href="business.html" class="nav-link">Business</a></li>
+              <li><a href="sports.html" class="nav-link">Sports</a></li>
+              <li><a href="politics.html" class="nav-link">Politics</a></li>
+              <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="hero">
+        <div class="hero-content">
+          <h1>Breaking News That Matters</h1>
+          <p>
+            Stay informed with real-time updates, in-depth analysis, and
+            comprehensive coverage from trusted journalists worldwide. Your
+            gateway to understanding the world.
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">10M+</span>
+              <span class="stat-label">Monthly Readers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">Countries Covered</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">24/7</span>
+              <span class="stat-label">Live Updates</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="search-section">
+        <div class="search-container">
+          <h2 class="search-title">Find the News You Care About</h2>
+          <div class="search-bar">
+            <input
+              type="text"
+              placeholder="Search breaking news, topics, or keywords..."
+              id="searchInput"
+            />
+            <button class="search-btn" onclick="searchNewsFromAPI()">
+              <span>Search</span>
+              <span>🔍</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- News Content -->
+      <div class="news-content">
+        <!-- Featured News -->
+        <div class="section-header">
+          <h2 class="section-title">Featured Stories</h2>
+          <a href="#" class="view-all">View All Stories</a>
+        </div>
+
+        <div class="featured-news">
+          <div class="featured-main" id="featuredMain">
+            <div class="featured-image">🌍 BREAKING NEWS</div>
+            <div class="featured-content">
+              <span class="featured-category">Loading...</span>
+              <h3 class="featured-title">Loading Featured Story...</h3>
+              <p class="featured-summary">
+                Please wait while we fetch the latest news...
+              </p>
+              <div class="featured-meta">
+                <span>NewsHub Pro</span>
+                <span>Just now</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-sidebar" id="featuredSidebar">
+            <div class="sidebar-item">
+              <span class="sidebar-category">Loading</span>
+              <h4 class="sidebar-title">Loading stories...</h4>
+              <div class="sidebar-meta">Please wait</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Latest News Grid -->
+        <div class="section-header">
+          <h2 class="section-title">Latest Updates</h2>
+          <a href="#" class="view-all">View All News</a>
+        </div>
+
+        <div class="news-grid" id="newsGrid">
+          <div class="loading">
+            <div class="spinner"></div>
+          </div>
+        </div>
+
+        <!-- Trending Section -->
+        <div class="trending-section">
+          <div class="section-header">
+            <h2 class="section-title">Trending Now</h2>
+            <a href="#" class="view-all">View Trending</a>
+          </div>
+
+          <div class="trending-list" id="trendingList">
+            <div class="loading">
+              <div class="spinner"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>NewsHub Pro</h3>
+            <p style="color: #cbd5e1; margin-bottom: 1.5rem; line-height: 1.6">
+              Your trusted source for professional news coverage, in-depth
+              analysis, and real-time updates from around the globe.
+            </p>
+            <div style="display: flex; gap: 1rem">
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >📧</a
+              >
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >🐦</a
+              >
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >📘</a
+              >
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >📱</a
+              >
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h3>News Categories</h3>
+            <a href="world.html">World News</a>
+            <a href="technology.html">Technology</a>
+            <a href="business.html">Business & Finance</a>
+            <a href="sports.html">Sports</a>
+            <a href="#">Entertainment</a>
+            <a href="#">Health & Science</a>
+          </div>
+
+          <div class="footer-section">
+            <h3>Services</h3>
+            <a href="#">Breaking News Alerts</a>
+            <a href="#">Newsletter Subscription</a>
+            <a href="#">Mobile App</a>
+            <a href="#">RSS Feeds</a>
+            <a href="#">Premium Analysis</a>
+            <a href="#">API Access</a>
+          </div>
+
+          <div class="footer-section">
+            <h3>About Us</h3>
+            <a href="#">Our Mission</a>
+            <a href="#">Editorial Team</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact Us</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 NewsHub Pro. All rights reserved. | Delivering
+            professional journalism since 2020
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- API Integration -->
+    <script src="js/api.js"></script>
+  </body>
+</html>

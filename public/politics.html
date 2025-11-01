@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NewsHub Pro - Politics & Government</title>
+    <link rel="stylesheet" href="css/politics.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div>
+            <div class="logo">NewsHub Pro</div>
+            <div class="tagline">Professional News & Analysis</div>
+          </div>
+          <nav>
+            <ul>
+              <li><a href="index.html" class="nav-link">Home</a></li>
+              <li><a href="world.html" class="nav-link">World</a></li>
+              <li><a href="technology.html" class="nav-link">Technology</a></li>
+              <li><a href="business.html" class="nav-link">Business</a></li>
+              <li><a href="sports.html" class="nav-link">Sports</a></li>
+              <li>
+                <a href="politics.html" class="nav-link active">Politics</a>
+              </li>
+              <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Breaking News Ticker -->
+    <div class="breaking-news">
+      <div class="container">
+        <span class="breaking-label">BREAKING</span>
+        <div class="ticker-content">
+          Senate passes landmark infrastructure bill by bipartisan vote •
+          Presidential approval ratings show significant shift • Supreme Court
+          announces major constitutional ruling • Congressional hearings on
+          digital privacy begin next week • State governors convene emergency
+          climate summit
+        </div>
+      </div>
+    </div>
+
+    <main class="container">
+      <!-- Politics Hero Section -->
+      <div class="politics-hero">
+        <div class="politics-hero-content">
+          <h1>Political Pulse</h1>
+          <p>
+            Stay informed with comprehensive political coverage, analysis, and
+            real-time updates on elections, policy changes, and government
+            decisions that shape our world.
+          </p>
+        </div>
+      </div>
+
+      <!-- Politics Content -->
+      <div class="politics-content">
+        <!-- Politics Categories -->
+        <div class="section-header">
+          <h2 class="section-title">Political Coverage</h2>
+          <a href="#" class="view-all">All Categories</a>
+        </div>
+
+        <div class="politics-categories">
+          <div class="category-card">
+            <span class="category-icon">🗳️</span>
+            <h3 class="category-title">Elections & Campaigns</h3>
+            <p class="category-description">
+              Latest updates on electoral races, campaign developments, and
+              voting information
+            </p>
+            <span class="category-count">Loading...</span>
+          </div>
+
+          <div class="category-card">
+            <span class="category-icon">📋</span>
+            <h3 class="category-title">Policy & Legislation</h3>
+            <p class="category-description">
+              Analysis of new policies, legislative processes, and government
+              regulations
+            </p>
+            <span class="category-count">Loading...</span>
+          </div>
+
+          <div class="category-card">
+            <span class="category-icon">🌍</span>
+            <h3 class="category-title">International Relations</h3>
+            <p class="category-description">
+              Diplomatic news, international treaties, and global political
+              developments
+            </p>
+            <span class="category-count">Loading...</span>
+          </div>
+
+          <div class="category-card">
+            <span class="category-icon">🏛️</span>
+            <h3 class="category-title">Government Operations</h3>
+            <p class="category-description">
+              Inside look at government functions, appointments, and
+              administrative changes
+            </p>
+            <span class="category-count">Loading...</span>
+          </div>
+        </div>
+
+        <!-- Featured Politics -->
+        <div class="section-header">
+          <h2 class="section-title">Featured Political Stories</h2>
+          <a href="#" class="view-all">View All Stories</a>
+        </div>
+
+        <div class="featured-politics" id="featuredPolitics">
+          <div class="featured-main">
+            <div class="featured-image">🏛️ POLITICS</div>
+            <div class="featured-content">
+              <span class="featured-category">Loading...</span>
+              <h3 class="featured-title">Loading Political News...</h3>
+              <p class="featured-summary">
+                Please wait while we fetch the latest political updates...
+              </p>
+              <div class="featured-meta">
+                <span>NewsHub Pro</span>
+                <span>Just now</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="featured-sidebar">
+            <div class="sidebar-item">
+              <span class="sidebar-category">Politics</span>
+              <h4 class="sidebar-title">Loading stories...</h4>
+              <div class="sidebar-meta">Please wait</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Election Tracker -->
+        <div class="election-tracker">
+          <div class="section-header">
+            <h2 class="section-title">Election Tracker 2025</h2>
+            <a href="#" class="view-all">Full Coverage</a>
+          </div>
+
+          <div class="tracker-stats">
+            <div class="stat-card">
+              <span class="stat-value">23</span>
+              <span class="stat-label">States with Elections</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">156</span>
+              <span class="stat-label">Registered Candidates</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">73%</span>
+              <span class="stat-label">Voter Registration</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-value">89</span>
+              <span class="stat-label">Days Until Election</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Latest Political News -->
+        <div class="section-header">
+          <h2 class="section-title">Latest Political News</h2>
+          <a href="#" class="view-all">View All News</a>
+        </div>
+
+        <div class="politics-grid" id="politicsGrid">
+          <div class="loading">
+            <div class="spinner"></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Political Coverage</h3>
+            <a href="#">Elections & Campaigns</a>
+            <a href="#">Policy Analysis</a>
+            <a href="#">Government Operations</a>
+            <a href="#">International Relations</a>
+            <a href="#">State & Local Politics</a>
+          </div>
+          <div class="footer-section">
+            <h3>Resources</h3>
+            <a href="#">Election Calendar</a>
+            <a href="#">Candidate Profiles</a>
+            <a href="#">Voting Information</a>
+            <a href="#">Policy Tracker</a>
+            <a href="#">Political Data</a>
+          </div>
+          <div class="footer-section">
+            <h3>Analysis</h3>
+            <a href="#">Expert Commentary</a>
+            <a href="#">Political Polls</a>
+            <a href="#">Fact Checking</a>
+            <a href="#">Opinion Pieces</a>
+            <a href="#">Research Reports</a>
+          </div>
+          <div class="footer-section">
+            <h3>Stay Connected</h3>
+            <a href="#">Newsletter Signup</a>
+            <a href="#">Breaking News Alerts</a>
+            <a href="#">Mobile App</a>
+            <a href="#">Social Media</a>
+            <a href="#">RSS Feeds</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 NewsHub Pro. All rights reserved. |
+            <a href="#" style="color: #5eead4">Privacy Policy</a> |
+            <a href="#" style="color: #5eead4">Terms of Service</a> |
+            <a href="#" style="color: #5eead4">Contact Us</a>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- API Integration -->
+    <script src="js/api.js"></script>
+  </body>
+</html>

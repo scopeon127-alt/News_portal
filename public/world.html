@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NewsHub Pro - World News & Global Updates</title>
+    <link rel="stylesheet" href="css/world.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div>
+            <div class="logo">NewsHub Pro</div>
+            <div class="tagline">Professional News & Analysis</div>
+          </div>
+          <nav>
+            <ul>
+              <li><a href="index.html" class="nav-link">Home</a></li>
+              <li><a href="world.html" class="nav-link active">World</a></li>
+              <li><a href="technology.html" class="nav-link">Technology</a></li>
+              <li><a href="business.html" class="nav-link">Business</a></li>
+              <li><a href="sports.html" class="nav-link">Sports</a></li>
+              <li><a href="politics.html" class="nav-link">Politics</a></li>
+              <li><a href="about.html" class="nav-link">About</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Breaking News Ticker -->
+    <div class="breaking-ticker">
+      <div class="ticker-content">
+        <span class="ticker-label">🚨 BREAKING</span>
+        <div class="ticker-items">
+          <span class="ticker-item"
+            >🌍 Climate Summit reaches historic agreement in Geneva</span
+          >
+          <span class="ticker-item"
+            >📈 Global markets surge on trade deal announcement</span
+          >
+          <span class="ticker-item"
+            >⚡ Europe announces massive renewable energy initiative</span
+          >
+          <span class="ticker-item"
+            >🛡️ UN Security Council holds emergency session on crisis</span
+          >
+          <span class="ticker-item"
+            >🤝 Major diplomatic breakthrough in Middle East talks</span
+          >
+        </div>
+      </div>
+    </div>
+
+    <main class="container">
+      <!-- World News Hero -->
+      <div class="world-hero">
+        <div class="world-hero-content">
+          <div class="breadcrumb">
+            <a href="index.html">Home</a>
+            <span>→</span>
+            <span>World News</span>
+          </div>
+
+          <h1>Global Perspectives</h1>
+          <p>
+            Comprehensive coverage of international affairs, breaking news from
+            every continent, and in-depth analysis of global trends shaping our
+            interconnected world.
+          </p>
+
+          <div class="global-stats">
+            <div class="stat-card">
+              <span class="stat-icon">🌍</span>
+              <span class="stat-number">195</span>
+              <span class="stat-label">Countries Covered</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-icon">📰</span>
+              <span class="stat-number">1,200+</span>
+              <span class="stat-label">Daily Articles</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-icon">📡</span>
+              <span class="stat-number">24/7</span>
+              <span class="stat-label">Live Updates</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-icon">👥</span>
+              <span class="stat-number">300+</span>
+              <span class="stat-label">Global Correspondents</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- World Map Section -->
+      <div class="world-map-section">
+        <div class="map-header">
+          <h2 class="map-title">Global News Hotspots</h2>
+          <p class="map-subtitle">
+            Interactive overview of major stories and developing situations
+            across the globe
+          </p>
+        </div>
+
+        <div class="world-map">
+          <div class="map-placeholder">
+            Interactive World Map - Click regions for detailed coverage
+          </div>
+        </div>
+
+        <div class="hotspots">
+          <div class="hotspot" onclick="loadRegionalNews('europe')">
+            <span class="hotspot-flag">🇪🇺</span>
+            <h3 class="hotspot-country">Europe</h3>
+            <div class="hotspot-stories">Loading...</div>
+            <p class="hotspot-preview">
+              EU climate initiatives, diplomatic developments, and economic
+              policy updates from across European capitals.
+            </p>
+          </div>
+
+          <div class="hotspot" onclick="loadRegionalNews('asia')">
+            <span class="hotspot-flag">🌏</span>
+            <h3 class="hotspot-country">Asia Pacific</h3>
+            <div class="hotspot-stories">Loading...</div>
+            <p class="hotspot-preview">
+              Technology innovations, trade developments, and regional security
+              updates from major Asian economies.
+            </p>
+          </div>
+
+          <div class="hotspot" onclick="loadRegionalNews('americas')">
+            <span class="hotspot-flag">🌎</span>
+            <h3 class="hotspot-country">Americas</h3>
+            <div class="hotspot-stories">Loading...</div>
+            <p class="hotspot-preview">
+              Political developments, economic trends, and social movements
+              across North and South America.
+            </p>
+          </div>
+
+          <div class="hotspot" onclick="loadRegionalNews('africa')">
+            <span class="hotspot-flag">🌍</span>
+            <h3 class="hotspot-country">Africa</h3>
+            <div class="hotspot-stories">Loading...</div>
+            <p class="hotspot-preview">
+              Economic growth initiatives, infrastructure developments, and
+              continental integration progress.
+            </p>
+          </div>
+
+          <div class="hotspot" onclick="loadRegionalNews('middle-east')">
+            <span class="hotspot-flag">🕌</span>
+            <h3 class="hotspot-country">Middle East</h3>
+            <div class="hotspot-stories">Loading...</div>
+            <p class="hotspot-preview">
+              Diplomatic initiatives, economic diversification efforts, and
+              regional cooperation developments.
+            </p>
+          </div>
+
+          <div class="hotspot" onclick="loadRegionalNews('oceania')">
+            <span class="hotspot-flag">🏝️</span>
+            <h3 class="hotspot-country">Oceania</h3>
+            <div class="hotspot-stories">Loading...</div>
+            <p class="hotspot-preview">
+              Climate action initiatives, Pacific cooperation, and sustainable
+              development projects.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Regional News Sections -->
+      <div class="regional-sections">
+        <div class="region-tabs">
+          <a href="#" class="region-tab active" data-region="europe">Europe</a>
+          <a href="#" class="region-tab" data-region="asia">Asia Pacific</a>
+          <a href="#" class="region-tab" data-region="americas">Americas</a>
+          <a href="#" class="region-tab" data-region="africa">Africa</a>
+          <a href="#" class="region-tab" data-region="middle-east"
+            >Middle East</a
+          >
+          <a href="#" class="region-tab" data-region="oceania">Oceania</a>
+        </div>
+
+        <!-- All region content divs -->
+        <div class="region-content active" id="europe">
+          <div class="region-news-grid">
+            <div class="loading"><div class="spinner"></div></div>
+          </div>
+        </div>
+
+        <div class="region-content" id="asia">
+          <div class="region-news-grid">
+            <div class="loading"><div class="spinner"></div></div>
+          </div>
+        </div>
+
+        <div class="region-content" id="americas">
+          <div class="region-news-grid">
+            <div class="loading"><div class="spinner"></div></div>
+          </div>
+        </div>
+
+        <div class="region-content" id="africa">
+          <div class="region-news-grid">
+            <div class="loading"><div class="spinner"></div></div>
+          </div>
+        </div>
+
+        <div class="region-content" id="middle-east">
+          <div class="region-news-grid">
+            <div class="loading"><div class="spinner"></div></div>
+          </div>
+        </div>
+
+        <div class="region-content" id="oceania">
+          <div class="region-news-grid">
+            <div class="loading"><div class="spinner"></div></div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>NewsHub Pro</h3>
+            <p style="color: #cbd5e1; margin-bottom: 1.5rem; line-height: 1.6">
+              Your trusted source for comprehensive global news coverage,
+              professional analysis, and real-time updates from every corner of
+              the world.
+            </p>
+            <div style="display: flex; gap: 1rem">
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >📧</a
+              >
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >🐦</a
+              >
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >📘</a
+              >
+              <a
+                href="#"
+                style="
+                  display: inline-block;
+                  background: #0d9488;
+                  padding: 0.75rem;
+                  border-radius: 8px;
+                  color: white;
+                "
+                >📱</a
+              >
+            </div>
+          </div>
+
+          <div class="footer-section">
+            <h3>World Regions</h3>
+            <a href="#">Europe</a>
+            <a href="#">Asia Pacific</a>
+            <a href="#">Americas</a>
+            <a href="#">Africa</a>
+            <a href="#">Middle East</a>
+            <a href="#">Oceania</a>
+          </div>
+
+          <div class="footer-section">
+            <h3>Global Services</h3>
+            <a href="#">Breaking News Alerts</a>
+            <a href="#">Regional Newsletters</a>
+            <a href="#">Crisis Updates</a>
+            <a href="#">Diplomatic Coverage</a>
+            <a href="#">Economic Reports</a>
+            <a href="#">Cultural Features</a>
+          </div>
+
+          <div class="footer-section">
+            <h3>Correspondents</h3>
+            <a href="#">Bureau Chiefs</a>
+            <a href="#">Field Reporters</a>
+            <a href="#">Local Contacts</a>
+            <a href="#">Expert Analysis</a>
+            <a href="#">Photo Journalism</a>
+            <a href="#">Video Reports</a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>
+            &copy; 2025 NewsHub Pro. All rights reserved. | Global journalism
+            excellence since 2020
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Regional news loading function
+      function loadRegionalNews(region) {
+        console.log("Loading news for region:", region);
+        // This will be handled by api.js
+        if (typeof window.loadRegionalNews === "function") {
+          window.loadRegionalNews(region);
+        }
+      }
+    </script>
+
+    <!-- API Integration - Keep this line as is -->
+    <script src="js/api.js"></script>
+  </body>
+</html>
